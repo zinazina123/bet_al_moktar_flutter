@@ -1,0 +1,105 @@
+{
+  "enter_code": "Enter Code",
+  "enter_code_desc": "Please enter the code sent to your email",
+  "submit": "Submit",
+  "not_receive_code": "Didn't receive the code?",
+  "resend": "Resend",
+  "code_hint": "Code*",
+  "please_enter_code": "Please enter the code",
+  "find_account": "Find Your Account",
+  "find_account_desc": "Please enter your email address to search for your account",
+  "your_email": "Your Email",
+  "please_enter_email": "Please enter your email",
+  "search": "Search",
+  "login": "Login",
+  "welcome_back": "Welcome back 👋👋",
+  "enter_email": "Enter your email",
+  "enter_password": "Enter your password",
+  "forgot_password": "Forgot Password?",
+  "dont_have_account": "Don't have an account?",
+  "sign_up": "Sign Up",
+  "create_account": "Create Account",
+  "create_account_desc": "Create an account to start ordering!",
+  "your_full_name": "Your Full Name",
+  "email_address": "Email Address",
+  "create_password": "Create Password",
+  "confirm_password": "Confirm Password",
+  "join_now": "Join Now",
+  "already_have_account": "Already have an account?",
+
+  "bill_title": "💵 Bill",
+  "subtotal": "Subtotal",
+  "tax": "Tax (%s%%)",
+  "discount": "Discount",
+  "coupon_hint": "Enter coupon code",
+  "apply_coupon": "Apply Coupon",
+  "total_amount": "Total Amount:",
+  "place_order": "Place Order",
+  "order_closed": "✅ Order has been closed",
+  "coupon_applied": "🎉 Discount of %s SAR applied",
+  "coupon_invalid": "❌ Invalid coupon code",
+
+
+
+
+  "settings": "Settings",
+  "my_profile": "My Profile",
+  "my_orders": "My Orders",
+  "scan_qr": "Scan QR Code",
+  "change_language": "Change Language",
+  "change_password": "Change Password",
+  "logout": "Log Out",
+  "logout_confirm": "Are you sure you want to log out?",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "exit": "Exit",
+  "feature_in_progress": "Feature in progress",
+
+ "cart_title": "Shopping Cart",
+  "cart_empty": "No products in the cart",
+  "total_label": "Total:",
+  "confirm_order": "Confirm Order",
+  "quantity": "Quantity",
+  
+
+
+
+ 
+  "add_to_cart": "Add to Cart",
+  "product_description": "Delicious {name} made with fresh ingredients and our special sauce.",
+  "added_successfully": "Added successfully",
+
+   "food_menu": "Food Menu",
+  "search_hint": "Search food...",
+  "all": "All",
+  "offers": "Offers",
+
+
+ "home": "Home",
+  "cart": "Cart",
+  "fav": "Favorites",
+  "setting": "Settings",
+
+
+
+   "order_details": "Order Details",
+  "select_branch": "Select Branch",
+  "select_branch_hint": "Choose restaurant branch",
+  "address": "Address",
+  "enter_address": "Enter full delivery address",
+  "phone": "Phone Number",
+  "phone_example": "e.g. 09XXXXXXXX",
+  "discount_code": "Discount Code",
+  "enter_discount": "Enter discount code",
+  "verify": "Verify",
+  "continue": "Continue",
+  "discount_code_min_length": "Code must be at least 6 characters",
+  "discount_valid": "Discount code verified successfully!",
+  "discount_invalid": "Invalid discount code",
+  "order_sent_success": "Order sent successfully",
+  "order_sent_error": "An error occurred while sending the order",
+  "branch_load_error": "Error loading branches",
+  "no_branches": "No branches available currently"
+
+
+}

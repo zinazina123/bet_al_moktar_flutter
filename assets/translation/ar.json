@@ -1,0 +1,103 @@
+{
+  "enter_code": "أدخل الرمز",
+  "enter_code_desc": "يرجى إدخال الرمز المرسل إلى بريدك الإلكتروني",
+  "submit": "إرسال",
+  "not_receive_code": "لم يصلك الرمز؟",
+  "resend": "إعادة الإرسال",
+  "code_hint": "الرمز*",
+  "please_enter_code": "يرجى إدخال الرمز",
+
+  "find_account": "ابحث عن حسابك",
+  "find_account_desc": "يرجى إدخال بريدك الإلكتروني للبحث عن حسابك",
+  "your_email": "بريدك الإلكتروني",
+  "please_enter_email": "يرجى إدخال بريدك الإلكتروني",
+  "search": "بحث",
+
+  "login": "تسجيل الدخول",
+  "welcome_back": "مرحبًا بعودتك 👋👋",
+  "enter_email": "أدخل بريدك الإلكتروني",
+  "enter_password": "أدخل كلمة المرور",
+  "forgot_password": "نسيت كلمة المرور؟",
+  "dont_have_account": "ليس لديك حساب؟",
+  "sign_up": "إنشاء حساب",
+
+  "create_account": "إنشاء حساب",
+  "create_account_desc": "قم بإنشاء حساب للبدء بالطلب!",
+  "your_full_name": "الاسم الكامل",
+  "email_address": "البريد الإلكتروني",
+  "create_password": "أنشئ كلمة مرور",
+  "confirm_password": "تأكيد كلمة المرور",
+  "join_now": "انضم الآن",
+  "already_have_account": "لديك حساب بالفعل؟",
+
+   "bill_title": "💵 الفاتورة",
+  "subtotal": "الإجمالي الفرعي",
+  "tax": "الضريبة (%s%%)",
+  "discount": "الخصم",
+  "coupon_hint": "أدخل كود الكوبون",
+  "apply_coupon": "تطبيق الكوبون",
+  "total_amount": "الإجمالي النهائي:",
+  "place_order": "إنهاء الطلب",
+  "order_closed": "✅ تم إغلاق الطلب",
+  "coupon_applied": "🎉 تم تطبيق الخصم %s ر.س",
+  "coupon_invalid": "❌ الكوبون غير صالح",
+
+
+   "settings": "الإعدادات",
+  "my_profile": "صفحتي الشخصية",
+  "my_orders": "طلباتي",
+  "scan_qr": "امسح رمز QR",
+  "change_language": "تغيير اللغة",
+  "change_password": "تغيير كلمة المرور",
+  "logout": "تسجيل الخروج",
+  "logout_confirm": "هل أنت متأكد من تسجيل الخروج؟",
+  "cancel": "إلغاء",
+  "confirm": "تأكيد",
+  "exit": "خروج",
+  "feature_in_progress": "ميزة قيد التطوير",
+
+ "cart_title": "سلة المشتريات",
+  "cart_empty": "لا توجد منتجات في السلة",
+  "total_label": "الإجمالي:",
+  "confirm_order": "تأكيد الطلب",
+  "quantity": "الكمية",
+
+   "add_to_cart": "أضف إلى السلة",
+  "product_description": "{name} لذيذ محضر بمكونات طازجة وصلصتنا الخاصة.",
+  "added_successfully": "تمت الإضافة بنجاح",
+
+    "food_menu": "بيت المختار",
+  "search_hint": "ابحث عن الطعام...",
+  "all": "الكل",
+  "offers": "العروض",
+
+
+    "home": "الرئيسية",
+  "cart": "السلة",
+  "fav": "المفضلة",
+  "setting": "الإعدادات",
+
+
+
+  "order_details": "تفاصيل الطلب",
+  "select_branch": "اختر الفرع",
+  "select_branch_hint": "اختر فرع المطعم",
+  "address": "العنوان",
+  "enter_address": "أدخل عنوان التوصيل بالتفصيل",
+  "phone": "رقم الجوال",
+  "phone_example": "مثال: 09XXXXXXXX",
+  "discount_code": "كود الخصم",
+  "enter_discount": "أدخل كود الخصم",
+  "verify": "تحقق",
+  "continue": "متابعة",
+  "discount_code_min_length": "الكود يجب أن يكون 6 خانات على الأقل",
+  "discount_valid": "تم التحقق من كود الخصم بنجاح!",
+  "discount_invalid": "كود الخصم غير صالح",
+  "order_sent_success": "تم إرسال الطلب بنجاح",
+  "order_sent_error": "حدث خطأ أثناء إرسال الطلب",
+  "branch_load_error": "حدث خطأ في تحميل الفروع",
+  "no_branches": "لا توجد فروع متاحة حالياً"
+
+
+}
+
